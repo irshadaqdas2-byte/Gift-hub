@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqdas Hussain | Affiliate Marketer & Dropshipping Expert</title>
+    <meta name="description" content="Portfolio and Amazon Affiliate Store of Aqdas Hussain - Expert in Affiliate Marketing, Dropshipping, and Virtual Assistant services.">
+    
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* ── VARIABLES & THEME ── */
+        :root {
+            --bg: #07090f;
+            --surface: #0e1220;
+            --accent: #00d4aa;
+            --indigo: #7c6af8;
+            --text: #e2e8f0;
+            --muted: #64748b;
+            --border: rgba(255, 255, 255, 0.08);
+            --glass: rgba(14, 18, 32, 0.8);
+        }
+
+        /* ── RESET & BASE STYLES ── */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, .font-syne {
+            font-family: 'Syne', sans-serif;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+
+        button, .btn {
+            cursor: pointer;
+            border: none;
+            outline: none;
+            font-family: 'DM Sans', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ── REUSABLE COMPONENTS ── */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-tag {
+            display: inline-block;
+            color: var(--accent);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title span {
+            color: var(--accent);
+        }
+
+        .glow-bg {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(124,106,248,0.15) 0%, rgba(0,212,170,0.05) 50%, rgba(0,0,0,0) 100%);
+            border-radius: 50%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background: linear-gradient(135deg, var(--indigo), #5b49df);
+            color: #ffffff;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 15px rgba(124, 106, 248, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(124, 106, 248, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text);
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            border: 1px solid var(--border);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--text);
+            transform: translateY(-3px);
+        }
+
+        /* ── NAVBAR ── */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--text);
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            color: var(--text);
+            font-size: 1.5rem;
+        }
+
+        /* ── HERO SECTION ── */
+        #hero {
+            padding: 140px 0 80px 0;
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-badge {
+            background: rgba(0, 214, 170, 0.1);
+            color: var(--accent);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(0, 214, 170, 0.2);
+        }
+
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 214, 170, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(0, 214, 170, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 214, 170, 0); }
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-text h1 span {
+            background: linear-gradient(135deg, var(--accent), var(--indigo));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            color: var(--muted);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 540px;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2.5rem;
+            border-top: 1px solid var(--border);
+            padding-top: 2rem;
+        }
+
+        .stat-item h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .stat-item p {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        /* Profile Card Card */
+        .profile-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .avatar-box {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            margin: 0 auto 1.5rem auto;
+            border: 3px solid var(--indigo);
+            padding: 5px;
+            background: var(--bg);
+        }
+
+        .avatar-box i {
+            font-size: 4rem;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            background: rgba(255,255,255,0.02);
+            border-radius: 50%;
+        }
+
+        .profile-card h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .profile-card .title {
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .skills-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .chip {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--border);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: var(--text);
+        }
+
+        .profile-card .btn-primary {
+            width: 100%;
+            justify-content: center;
+            background: #25d366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+        .profile-card .btn-primary:hover {
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
+        /* ── SERVICES ── */
+        #services {
+            padding: 80px 0;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 2.5rem 2rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--indigo);
+            box-shadow: 0 10px 25px rgba(124,106,248,0.08);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* ── PRODUCT GALLERY (NOW WITH 20 AMAZON CATEGORIES) ── */
+        #gallery {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .gallery-filters {
+            display: flex;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 0.75rem;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .filter-btn {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 0.85rem;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--accent);
+            color: var(--bg);
+            border-color: var(--accent);
+            font-weight: 600;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .product-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.4s ease;
+            padding: 1.5rem;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 20px rgba(0, 214, 170, 0.05);
+        }
+
+        .product-img-box {
+            height: 120px;
+            background: #121729;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin-bottom: 1.25rem;
+            position: relative;
+        }
+
+        .product-img-box i {
+            font-size: 3rem;
+            color: var(--indigo);
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover .product-img-box i {
+            color: var(--accent);
+            transform: scale(1.1);
+        }
+
+        .badge-platform {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            background: rgba(7, 9, 15, 0.8);
+            backdrop-filter: blur(5px);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--accent);
+            border: 1px solid rgba(0, 214, 170, 0.2);
+        }
+
+        .product-info h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .product-trends {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+
+        .product-trends strong {
+            color: var(--text);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .amazon-btn {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: auto;
+        }
+
+        .amazon-btn:hover {
+            color: #ffffff;
+        }
+
+        /* ── PRICING ── */
+        #pricing {
+            padding: 80px 0;
+        }
+
+        .pricing-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .pricing-card.popular {
+            border-color: var(--indigo);
+            box-shadow: 0 10px 30px rgba(124,106,248,0.15);
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--indigo);
+            color: #ffffff;
+            padding: 0.3rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .plan-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--muted);
+            margin-bottom: 1rem;
+        }
+
+        .plan-price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 2rem;
+            font-family: 'Syne', sans-serif;
+        }
+
+        .plan-price span {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--muted);
+        }
+
+        .plan-features {
+            margin-bottom: 2.5rem;
+            text-align: left;
+        }
+
+        .plan-features li {
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--text);
+        }
+
+        .plan-features li i {
+            color: var(--accent);
+        }
+
+        .pricing-card .btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* ── TESTIMONIALS ── */
+        #testimonials {
+            padding: 80px 0;
+        }
+
+        .testi-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 2.5rem;
+            border-radius: 20px;
+        }
+
+        .stars {
+            color: #ffb800;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .testi-text {
+            color: var(--text);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
+        .client-info h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .client-info p {
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        /* ── ABOUT ── */
+        #about {
+            padding: 80px 0;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-img-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-img-box i {
+            font-size: 6rem;
+            color: rgba(255,255,255,0.03);
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .about-bio {
+            color: var(--muted);
+            margin-bottom: 2rem;
+        }
+
+        .skills-bars {
+            margin-bottom: 2.5rem;
+        }
+
+        .skill-progress {
+            margin-bottom: 1.25rem;
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+
+        .bar-bg {
+            background: rgba(255,255,255,0.05);
+            height: 6px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            background: linear-gradient(90deg, var(--indigo), var(--accent));
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .achievements {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .ach-item h4 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .ach-item p {
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        /* ── CONTACT ── */
+        #contact {
+            padding: 80px 0 120px 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 4rem;
+        }
+
+        .contact-info-box {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .info-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 1.5rem;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(0, 214, 170, 0.1);
+            color: var(--accent);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .info-details p {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .info-details h4 {
+            font-size: 1.05rem;
+            font-weight: 600;
+        }
+
+        /* Form */
+        .contact-form {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 2.5rem;
+            border-radius: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .form-group input, .form-group textarea {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            padding: 0.85rem 1rem;
+            border-radius: 10px;
+            color: #ffffff;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.95rem;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--indigo);
+            outline: none;
+        }
+
+        .contact-form .btn-primary {
+            width: 100%;
+            justify-content: center;
+            padding: 1rem;
+            font-size: 1rem;
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            background: var(--surface);
+            border-top: 1px solid var(--border);
+            padding: 2.5rem 0;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        .social-icon:hover {
+            background: var(--indigo);
+            color: #ffffff;
+            border-color: var(--indigo);
+            transform: translateY(-2px);
+        }
+
+        /* ── FLOATING WHATSAPP ── */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: floatWap 3s ease-in-out infinite;
+        }
+
+        @keyframes floatWap {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* ── RESPONSIVENESS ── */
+        @media (max-width: 1024px) {
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .grid-3 { grid-template-columns: repeat(2, 1fr); }
+            .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+            .about-img-box { height: 300px; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background: var(--surface);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                transition: 0.4s ease;
+                border-top: 1px solid var(--border);
+            }
+            .nav-menu.active { left: 0; }
+            .hamburger { display: block; }
+            .hero-text h1 { font-size: 2.6rem; }
+            .hero-ctas { flex-direction: column; }
+            .hero-stats { gap: 1.5rem; }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-grid, .grid-3 { grid-template-columns: 1fr; }
+            .section-title { font-size: 2rem; }
+            .footer-container { flex-direction: column; gap: 1.5rem; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ── NAVBAR ── -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Aqdas<span>.</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Product Gallery</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- ── HERO SECTION ── -->
+    <section id="hero">
+        <div class="glow-bg" style="top: 10%; left: 10%;"></div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="dot"></span> Available for Projects · Pakistan
+                </div>
+                <h1>Digital Growth<br>Expert in <span>Pakistan</span></h1>
+                <p class="hero-desc">Helping brands scale dynamically via data-backed Affiliate Marketing models, automated Dropshipping architectures, and premium Virtual Assistant management.</p>
+                <div class="hero-ctas">
+                    <a href="#gallery" class="btn btn-primary">Explore Gallery <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Hire Me</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Projects Done</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Support</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Presentation Card -->
+            <div class="profile-card">
+                <div class="avatar-box">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h2>Aqdas Hussain</h2>
+                <div class="title">Affiliate Marketer & Dropshipping Expert</div>
+                <div class="skills-chips">
+                    <span class="chip">Affiliate Marketing</span>
+                    <span class="chip">Dropshipping</span>
+                    <span class="chip">Virtual Assistant</span>
+                    <span class="chip">Amazon FBA</span>
+                </div>
+                <a href="https://wa.me/923092655125" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Chat via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SERVICES SECTION ── -->
+    <section id="services">
+        <div class="container">
+            <span class="section-tag">Expertise</span>
+            <h2 class="section-title">Professional <span>Services</span></h2>
+            <div class="grid-3">
+                <div class="service-card">
+                    <i class="fas fa-chart-line service-icon"></i>
+                    <h3>Affiliate Marketing</h3>
+                    <p>Strategic setup of targeted affiliate engines focusing on high conversion tracking and tailored link monetization structures.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-ship service-icon"></i>
+                    <h3>Dropshipping</h3>
+                    <p>Automated global supplier alignment with clean store architecture for effortless cross-border e-commerce operations.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-laptop-code service-icon"></i>
+                    <h3>Virtual Assistant</h3>
+                    <p>High-efficiency operations management ranging from customer support alignment to store inventory analytics.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fab fa-amazon service-icon"></i>
+                    <h3>Amazon FBA</h3>
+                    <p>Product prospecting, optimized indexing strategy, and listing configurations for scaling FBA storefronts.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-bullhorn service-icon"></i>
+                    <h3>Social Media Marketing</h3>
+                    <p>Highly tailored content distribution loops and micro-influencer targeting matrices to capture localized intent.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-store service-icon"></i>
+                    <h3>Store Customization</h3>
+                    <p>Clean UI/UX deployment for professional conversion paths on platforms like Shopify, Daraz, and Woo Commerce.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── PRODUCT GALLERY (WITH ALL 20 AMAZON CATEGORIES INTEGRATED) ── -->
+    <section id="gallery">
+        <div class="glow-bg" style="bottom: 5%; right: 5%;"></div>
+        <div class="container">
+            <span class="section-tag">E-Commerce Hub</span>
+            <h2 class="section-title">Product & Category <span>Gallery</span></h2>
+            
+            <!-- Strategic Filters -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Categories</button>
+                <button class="filter-btn" data-filter="home-lifestyle">Home & Lifestyle</button>
+                <button class="filter-btn" data-filter="tech-gadgets">Tech & Electronics</button>
+                <button class="filter-btn" data-filter="beauty-health">Beauty & Health</button>
+                <button class="filter-btn" data-filter="hobbies-creative">Hobbies & Creative</button>
+                <button class="filter-btn" data-filter="automotive-industrial">Auto & Industrial</button>
+            </div>
+
+            <!-- Grid Container for 20 Categories -->
+            <div class="gallery-grid">
+                
+                <!-- Cat 1 -->
+                <div class="product-card" data-category="home-lifestyle">
+                    <div class="product-img-box"><i class="fas fa-kitchen-set"></i><div class="badge-platform">Amazon FBA</div></div>
+                    <div class="product-info">
+                        <h3>Home & Kitchen</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Storage containers, air fryers, space-saving furniture.</div>
+                        <a href="https://www.amazon.com/s?k=home+kitchen" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 2 -->
+                <div class="product-card" data-category="beauty-health">
+                    <div class="product-img-box"><i class="fas fa-spa"></i><div class="badge-platform">Affiliate</div></div>
+                    <div class="product-info">
+                        <h3>Beauty & Personal Care</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Acne patches, anti-aging serums, clean beauty, hair oils.</div>
+                        <a href="https://www.amazon.com/s?k=beauty+personal+care" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 3 -->
+                <div class="product-card" data-category="beauty-health">
+                    <div class="product-img-box"><i class="fas fa-heart-pulse"></i><div class="badge-platform">Dropship</div></div>
+                    <div class="product-info">
+                        <h3>Health & Household</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Vitamins, dietary supplements, magnesium formulas.</div>
+                        <a href="https://www.amazon.com/s?k=health+household" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 4 -->
+                <div class="product-card" data-category="home-lifestyle">
+                    <div class="product-img-box"><i class="fas fa-vest"></i><div class="badge-platform">Affiliate</div></div>
+                    <div class="product-info">
+                        <h3>Clothing & Shoes</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Athleisure wear, basic leggings, comfort footwear.</div>
+                        <a href="https://www.amazon.com/s?k=clothing+shoes+jewelry" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 5 -->
+                <div class="product-card" data-category="tech-gadgets">
+                    <div class="product-img-box"><i class="fas fa-plug"></i><div class="badge-platform">Amazon FBA</div></div>
+                    <div class="product-info">
+                        <h3>Electronics Accessories</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Fast charging cables, phone cases, laptop stands.</div>
+                        <a href="https://www.amazon.com/s?k=electronics+accessories" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 6 -->
+                <div class="product-card" data-category="home-lifestyle">
+                    <div class="product-img-box"><i class="fas fa-paw"></i><div class="badge-platform">Dropship</div></div>
+                    <div class="product-info">
+                        <h3>Pet Supplies</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Premium dog food toppers, grooming tools, pet beds.</div>
+                        <a href="https://www.amazon.com/s?k=pet+supplies" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 7 -->
+                <div class="product-card" data-category="hobbies-creative">
+                    <div class="product-img-box"><i class="fas fa-puzzle-piece"></i><div class="badge-platform">Affiliate</div></div>
+                    <div class="product-info">
+                        <h3>Toys & Games</h3>
+                        <div class="product-trends"><strong>Trending:</strong> STEM educational kits, Lego sets, sensory squeeze toys.</div>
+                        <a href="https://www.amazon.com/s?k=toys+games" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 8 -->
+                <div class="product-card" data-category="hobbies-creative">
+                    <div class="product-img-box"><i class="fas fa-person-running"></i><div class="badge-platform">Amazon FBA</div></div>
+                    <div class="product-info">
+                        <h3>Sports & Outdoors</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Motivational water bottles, yoga mats, camping gear.</div>
+                        <a href="https://www.amazon.com/s?k=sports+outdoors" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 9 -->
+                <div class="product-card" data-category="beauty-health">
+                    <div class="product-img-box"><i class="fas fa-utensils"></i><div class="badge-platform">Dropship</div></div>
+                    <div class="product-info">
+                        <h3>Grocery & Gourmet</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Specialty sauces, organic snacks, match powder mixes.</div>
+                        <a href="https://www.amazon.com/s?k=grocery+gourmet+food" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 10 -->
+                <div class="product-card" data-category="home-lifestyle">
+                    <div class="product-img-box"><i class="fas fa-baby"></i><div class="badge-platform">Affiliate</div></div>
+                    <div class="product-info">
+                        <h3>Baby Products</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Skin-safe lotions, diaper organizers, teething toys.</div>
+                        <a href="https://www.amazon.com/s?k=baby+products" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 11 -->
+                <div class="product-card" data-category="tech-gadgets">
+                    <div class="product-img-box"><i class="fas fa-pen-ruler"></i><div class="badge-platform">Amazon FBA</div></div>
+                    <div class="product-info">
+                        <h3>Office Products</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Ergonomic desk pads, unique planners, organizers.</div>
+                        <a href="https://www.amazon.com/s?k=office+products" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 12 -->
+                <div class="product-card" data-category="tech-gadgets">
+                    <div class="product-img-box"><i class="fas fa-house-signal"></i><div class="badge-platform">Dropship</div></div>
+                    <div class="product-info">
+                        <h3>Smart Home Devices</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Smart light bulbs, security plugs, motion sensors.</div>
+                        <a href="https://www.amazon.com/s?k=smart+home+devices" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 13 -->
+                <div class="product-card" data-category="automotive-industrial">
+                    <div class="product-img-box"><i class="fas fa-screwdriver-wrench"></i><div class="badge-platform">Affiliate</div></div>
+                    <div class="product-info">
+                        <h3>Tools & Improvement</h3>
+                        <div class="product-trends"><strong>Trending:</strong> LED strip lights, modern shower heads, tool kits.</div>
+                        <a href="https://www.amazon.com/s?k=tools+home+improvement" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 14 -->
+                <div class="product-card" data-category="home-lifestyle">
+                    <div class="product-img-box"><i class="fas fa-seedling"></i><div class="badge-platform">Amazon FBA</div></div>
+                    <div class="product-info">
+                        <h3>Patio, Lawn & Garden</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Solar garden lights, raised beds, watering hoses.</div>
+                        <a href="https://www.amazon.com/s?k=patio+lawn+garden" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 15 -->
+                <div class="product-card" data-category="automotive-industrial">
+                    <div class="product-img-box"><i class="fas fa-car"></i><div class="badge-platform">Dropship</div></div>
+                    <div class="product-info">
+                        <h3>Automotive Gear</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Dash cams, car phone mounts, microfibers.</div>
+                        <a href="https://www.amazon.com/s?k=automotive+accessories" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 16 -->
+                <div class="product-card" data-category="automotive-industrial">
+                    <div class="product-img-box"><i class="fas fa-flask"></i><div class="badge-platform">Affiliate</div></div>
+                    <div class="product-info">
+                        <h3>Industrial & Scientific</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Nitrile exam gloves, digital scales, lab metrics.</div>
+                        <a href="https://www.amazon.com/s?k=industrial+scientific" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 17 -->
+                <div class="product-card" data-category="home-lifestyle">
+                    <div class="product-img-box"><i class="fas fa-suitcase-rolling"></i><div class="badge-platform">Amazon FBA</div></div>
+                    <div class="product-info">
+                        <h3>Luggage & Travel Gear</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Packing cubes sets, toiletry hanging bags.</div>
+                        <a href="https://www.amazon.com/s?k=luggage+travel+gear" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 18 -->
+                <div class="product-card" data-category="hobbies-creative">
+                    <div class="product-img-box"><i class="fas fa-paintbrush"></i><div class="badge-platform">Dropship</div></div>
+                    <div class="product-info">
+                        <h3>Arts, Crafts & Sewing</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Acrylic paint sets, detailed crochet kits.</div>
+                        <a href="https://www.amazon.com/s?k=arts+crafts+sewing" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 19 -->
+                <div class="product-card" data-category="tech-gadgets">
+                    <div class="product-img-box"><i class="fas fa-music"></i><div class="badge-platform">Affiliate</div></div>
+                    <div class="product-info">
+                        <h3>Musical Instruments</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Wireless lavalier microphones, podcast gear.</div>
+                        <a href="https://www.amazon.com/s?k=musical+instruments" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cat 20 -->
+                <div class="product-card" data-category="hobbies-creative">
+                    <div class="product-img-box"><i class="fas fa-hands"></i><div class="badge-platform">Amazon FBA</div></div>
+                    <div class="product-info">
+                        <h3>Handmade Products</h3>
+                        <div class="product-trends"><strong>Trending:</strong> Personalized gifts, organic body butters.</div>
+                        <a href="https://www.amazon.com/s?k=handmade" target="_blank" class="amazon-btn">View Store <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── PRICING SECTION ── -->
+    <section id="pricing">
+        <div class="container">
+            <span class="section-tag">Flexible Plans</span>
+            <h2 class="section-title">Service <span>Packages</span></h2>
+            <div class="grid-3">
+                <!-- Starter -->
+                <div class="pricing-card">
+                    <div>
+                        <div class="plan-name">Starter Setup</div>
+                        <div class="plan-price">PKR 5,000</div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Basic Niche Assessment</li>
+                            <li><i class="fas fa-check"></i> Initial Store Configuration</li>
+                            <li><i class="fas fa-check"></i> 10 High-Margin Additions</li>
+                            <li><i class="fas fa-check"></i> Email Delivery Asset</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Get Started</a>
+                </div>
+                <!-- Pro -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div>
+                        <div class="plan-name">Professional Scaling</div>
+                        <div class="plan-price">PKR 15,000</div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> High-Converting Product Matrix</li>
+                            <li><i class="fas fa-check"></i> Premium Cross-Border Setup</li>
+                            <li><i class="fas fa-check"></i> Advanced Link Configurations</li>
+                            <li><i class="fas fa-check"></i> 30-Day Support Loop</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Choose Pro</a>
+                </div>
+                <!-- Enterprise -->
+                <div class="pricing-card">
+                    <div>
+                        <div class="plan-name">Enterprise Managed</div>
+                        <div class="plan-price">PKR 35,000<span>/mo</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Full Operational VA Handling</li>
+                            <li><i class="fas fa-check"></i> Continuous Scaling Layouts</li>
+                            <li><i class="fas fa-check"></i> Automated Logistics Pipeline</li>
+                            <li><i class="fas fa-check"></i> 24/7 Priority Support Desk</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Hire Monthly</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TESTIMONIALS SECTION ── -->
+    <section id="testimonials">
+        <div class="container">
+            <span class="section-tag">Validation</span>
+            <h2 class="section-title">Client <span>Reviews</span></h2>
+            <div class="grid-3">
+                <div class="testi-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"Aqdas transformed our storefront system completely. Our conversions doubled inside three weeks due to his clean niche targeting metrics."</p>
+                    <div class="client-info"><h4>Kamran Malik</h4><p>E-com Operator</p></div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"Outstanding professionalism as a Virtual Assistant. He keeps store analytics crystal clear and handles cross-border tracking effectively."</p>
+                    <div class="client-info"><h4>Sarah J.</h4><p>Shopify Store Owner</p></div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testi-text">"The structured Amazon configuration layout he provided helped us prioritize high-margin goods immediately. Highly recommended!"</p>
+                    <div class="client-info"><h4>Zainab Raza</h4><p>Digital Merchant</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── ABOUT SECTION ── -->
+    <section id="about">
+        <div class="container about-grid">
+            <div class="about-img-box">
+                <i class="fas fa-id-card-clip"></i>
+            </div>
+            <div class="about-text">
+                <span class="section-tag">About Me</span>
+                <h3>Aqdas Hussain</h3>
+                <p class="about-bio">With over 3 years of hands-on mastery in building digital acquisition funnels, I specialize in establishing fully responsive Amazon affiliate storefronts, scalable automated dropshipping models, and reliable virtual assistant management pipelines designed to scale structural margins cleanly.</p>
+                
+                <div class="skills-bars">
+                    <div class="skill-progress">
+                        <div class="skill-info"><span>Affiliate Marketing</span><span>95%</span></div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="skill-info"><span>Dropshipping Setup</span><span>90%</span></div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="skill-info"><span>Virtual Assistant Tasks</span><span>88%</span></div>
+                        <div class="bar-bg"><div class="bar-fill" style="width: 88%;"></div></div>
+                    </div>
+                </div>
+
+                <div class="achievements">
+                    <div class="ach-item"><h4>3+ Years</h4><p>Experience</p></div>
+                    <div class="ach-item"><h4>50+</h4><p>Projects Done</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT SECTION ── -->
+    <section id="contact">
+        <div class="container">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Let's <span>Connect</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info-box">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div class="info-details"><p>WhatsApp Contact</p><h4>+92 309 2655125</h4></div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="info-details"><p>Email Queries</p><h4>aqdashussain@email.com</h4></div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+                        <div class="info-details"><p>Operational Location</p><h4>Pakistan</h4></div>
+                    </div>
+                </div>
+
+                <!-- Functional WhatsApp Form Setup -->
+                <form class="contact-form" id="whatsappForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Interested Service</label>
+                        <input type="text" id="service" placeholder="e.g., Amazon Store Setup, Dropshipping" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Detailed Message</label>
+                        <textarea id="message" rows="4" placeholder="Tell me about your project goals..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send via WhatsApp <i class="fab fa-whatsapp"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Aqdas Hussain. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="https://wa.me/923092655125" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ── FLOATING WHATSAPP BUTTON ── -->
+    <a href="https://wa.me/923092655125" class="whatsapp-float" target="_blank" aria-label="Open WhatsApp Chat">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ── INTERACTIVE JAVASCRIPT ── -->
+    <script>
+        // Responsive Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = menuToggle.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                menuToggle.querySelector('i').classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // Smart Filter System for 20 Categories
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                productCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Contact Form Automation to WhatsApp API
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const clientName = document.getElementById('name').value;
+            const chosenService = document.getElementById('service').value;
+            const detailedMsg = document.getElementById('message').value;
+            
+            const baseWhatsAppNum = "923092655125";
+            
+            const constructedText = `Hello Aqdas, my name is ${encodeURIComponent(clientName)}.%0A%0A` +
+                                    `*Project Strategy Interest:* ${encodeURIComponent(chosenService)}%0A` +
+                                    `*Details:* ${encodeURIComponent(detailedMsg)}`;
+            
+            window.open(`https://wa.me/${baseWhatsAppNum}?text=${constructedText}`, '_blank');
+        });
+    </script>
+</body>
+</html>
